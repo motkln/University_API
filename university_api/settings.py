@@ -46,7 +46,8 @@ INSTALLED_APPS = [
     'rest_framework',
     'drf_yasg',
     'django_filters',
-    'education'
+    'education',
+    'users',
 ]
 
 MIDDLEWARE = [
